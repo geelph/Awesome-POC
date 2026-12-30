@@ -295,6 +295,7 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Atlassian Questions For Confluence 身份认证绕过漏洞 CVE-2022-26138
   * AVCON6 系统管理平台 download.action 任意文件下载漏洞
   * AVCON6 系统管理平台 org_execl_download.action 任意文件下载漏洞
+  * Budibase Webhook 查询参数认证绕过漏洞 CVE-2026-31816
   * Cacti graph_view.php SQL注入导致远程代码执行漏洞 CVE-2023-39361&CVE-2024-31459
   * Cacti remote_agent.php 前台命令注入漏洞 CVE-2022-46169
   * Cacti RRDTool 后台参数注入导致远程代码执行 CVE-2025-24367
@@ -304,14 +305,20 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Casdoor static 任意文件读取漏洞
   * Celery 4.0 Redis未授权访问+Pickle反序列化利用
   * Cerebro request SSRF漏洞
+  * Chartbrew MongoDB 数据集查询远程代码执行漏洞 CVE-2026-25887
   * Citrix XenMobile 任意文件读取 CVE-2020-8209
   * CloudPanel makefile 任意文件上传漏洞 CVE-2023-35885
   * CMA客诉管理系统 upFile.ashx 任意文件上传漏洞
+  * ComfyUI-Manager 远程代码执行漏洞 CVE-2025-67303
+  * ComfyUI-Manager 配置处理器 CRLF 注入漏洞 CVE-2026-22777
   * Coremail 路径遍历与文件上传漏洞
   * Coremail 配置信息泄露漏洞
   * Crawlab file 任意文件读取漏洞
   * Crawlab users 任意用户添加漏洞
   * Dapr Dashboard configurations 未授权访问漏洞 CVE-2022-38817
+  * DataEase H2 JDBC 远程命令执行漏洞 CVE-2025-32966
+  * DataEase JWT 认证绕过漏洞 CVE-2025-49001
+  * DataEase 白名单路径穿越认证绕过漏洞 CVE-2024-56511
   * Dogtag PKI XML实体注入漏洞 CVE-2022-2414
   * Dolibarr edit.php 远程命令执行漏洞 CVE-2022-40871
   * E-message 越权访问漏洞
@@ -345,6 +352,7 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Go-fastdfs GetClientIp 未授权访问漏洞
   * Go-fastdfs upload 任意文件上传漏洞 CVE-2023-1800
   * Gogs 任意用户登录漏洞 CVE-2018-18925
+  * Gogs 符号链接导致远程命令注入漏洞 CVE-2025-8110
   * Grafana 8.x 插件模块目录穿越漏洞 CVE-2021-43798
   * Grafana mysql 后台任意文件读取漏洞 CVE-2019-19499
   * Grafana SQL 表达式远程代码执行漏洞 CVE-2024-9264
@@ -370,7 +378,7 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Jellyfin RemoteImageController.cs SSRF漏洞 CVE-2021-29490
   * Jellyfin 任意文件读取漏洞 CVE-2021-21402
   * Jetbrains TeamCity 认证绕过导致远程命令执行漏洞 CVE-2023-42793
-  * JetBrains TeamCity 身份验证绕过漏洞  CVE-2024-27198
+  * JetBrains TeamCity 身份验证绕过漏洞 CVE-2024-27198
   * JimuReport FreeMarker 服务端模板注入命令执行 CVE-2023-4450
   * JumpServer 未授权接口 远程命令执行漏洞
   * JumpServer 远程代码执行漏洞 CVE-2024-29201&CVE-2024-29202
@@ -401,6 +409,7 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * MLflow get-artifact 任意文件读取漏洞 CVE-2023-1177
   * Mojarra JSF ViewState 反序列化漏洞
   * mongo-express 远程代码执行漏洞 CVE-2019-10758
+  * n8n Content-Type 混淆任意文件读取至 RCE 漏洞 CVE-2026-21858
   * n8n Pyodide 沙箱逃逸导致远程代码执行漏洞 CVE-2025-68668
   * n8n 表达式沙箱逃逸导致远程代码执行漏洞 CVE-2025-68613
   * Nexus Repository Manager 3 extdirect 远程命令执行漏洞 CVE-2019-7238
@@ -408,6 +417,7 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Nexus Repository Manager 3 group 远程命令执行漏洞 CVE-2020-10199
   * Nexus Repository Manager 3 未授权目录穿越漏洞 CVE-2024-4956
   * Nexus Repository Manger change-password 低权限修改管理员密码漏洞 CVE-2020-11444
+  * Nginx UI 未授权备份下载与加密密钥泄露漏洞 CVE-2026-27944
   * nginxWebUI cmdOver 后台命令执行漏洞
   * nginxWebUI runCmd 远程命令执行漏洞
   * node-postgres 代码执行漏洞 CVE-2017-16082
@@ -416,6 +426,7 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * ntopng权限绕过漏洞 CVE-2021-28073
   * OfficeWeb365 SaveDraw 任意文件上传漏洞
   * OneBlog 小于v2.2.1 远程命令执行漏洞
+  * ownCloud graphapi 信息泄露漏洞 CVE-2023-49103
   * PDF.js 任意 JavaScript 代码执行 CVE-2024-4367
   * pgAdmin ≤ 6.16 无授权远程命令执行漏洞 CVE-2022-4223
   * pgAdmin ≤ 7.6 后台远程命令执行漏洞 CVE-2023-5002
@@ -585,7 +596,9 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Adobe ColdFusion 文件读取漏洞 CVE-2010-2861
   * Adobe ColdFusion 本地文件包含漏洞 CVE-2023-26360
   * Apache ActiveMQ Console 控制台默认弱口令
+  * Apache ActiveMQ Jolokia API 未授权访问漏洞 CVE-2024-32114
   * Apache ActiveMQ Jolokia 后台远程代码执行漏洞 CVE-2022-41678
+  * Apache ActiveMQ Jolokia 远程代码执行漏洞 CVE-2026-34197
   * Apache ActiveMQ OpenWire 协议反序列化命令执行漏洞 CVE-2023-46604
   * Apache ActiveMQ 任意文件写入漏洞 CVE-2016-3088
   * Apache ActiveMQ 信息泄漏漏洞 CVE-2017-15709
@@ -605,6 +618,7 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Apache Kylin config 未授权配置泄露 CVE-2020-13937
   * Apache Kylin CubeService.java 命令注入漏洞 CVE-2020-1956
   * Apache Kylin DiagnosisController.java 命令注入漏洞 CVE-2020-13925
+  * Apache Linkis MySQL JDBC 数据源反序列化远程代码执行漏洞 CVE-2022-44645
   * Apache Log4j Server 反序列化命令执行漏洞 CVE-2017-5645
   * Apache Log4j2 lookup JNDI 注入漏洞 CVE-2021-44228
   * Apache Mod_jk 访问控制权限绕过 CVE-2018-11759
@@ -657,6 +671,7 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Apache Tomcat AJP 文件包含漏洞 CVE-2020-1938
   * Apache Tomcat PUT 方法任意写文件漏洞 CVE-2017-12615
   * Apache Tomcat RCE Via JSP Upload Bypass CVE 2017 12617
+  * Apache Tomcat Tribes EncryptInterceptor 绕过远程代码执行漏洞 CVE-2026-34486
   * Apache Tomcat WebSocket 拒绝服务漏洞 CVE-2020-13935
   * Apache Tomcat 信息泄露漏洞 CVE-2021-24122
   * Apache Tomcat 远程代码执行漏洞 CVE-2025-24813
@@ -783,12 +798,14 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Label Studio 任意文件读取漏洞 CVE-2025-25295
   * Langflow ≤ 1.6.9 CORS 配置错误导致令牌劫持和远程命令执行漏洞 CVE-2025-34291
   * Langflow code API 未授权远程代码执行漏洞 CVE-2025-3248
+  * Langflow CSV Agent 远程代码执行漏洞 CVE-2026-27966
   * Langflow 服务器端请求伪造漏洞 CVE-2025-68477
   * Ollama extractFromZipFile 目录穿越漏洞 CVE-2024-45436
   * Ollama 文件存在性泄露漏洞 CVE-2024-39719
   * Ollama 文件存在性泄露漏洞 CVE-2024-39722
   * Ollama 未授权访问漏洞 CNVD-2025-04094
   * Ollama 目录遍历致代码执行漏洞 CVE-2024-37032
+  * OpenClaw 跨站 WebSocket 劫持漏洞 CVE-2026-25253
   * OpenCode 远程代码执行漏洞 CVE-2026-22812
 - 其他漏洞
 
@@ -874,14 +891,17 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
   * Spring Messaging 远程命令执行漏洞 CVE-2018-1270
   * Spring Security OAuth2 远程命令执行漏洞 CVE-2016-4977
   * Spring WebFlow 远程代码执行漏洞 CVE-2017-4971
+  * Spring 框架因 Jetty URI 解析不一致导致的路径穿越漏洞 CVE-2025-41242
   * ThinkPHP 2.x 任意代码执行漏洞
   * ThinkPHP 命令执行漏洞 CNVD-2022-86535
   * ThinkPHP 多语言本地文件包含漏洞
   * ThinkPHP5 5.0.22 5.1.29 远程代码执行漏洞
   * ThinkPHP5 5.0.23 远程代码执行漏洞
   * ThinkPHP5 SQL注入漏洞 && 敏感信息泄露
+  * Vite 开发服务器 WebSocket 任意文件读取漏洞 CVE-2026-39363
   * Vite 开发服务器任意文件读取漏洞 CNVD-2022-44615
   * Vite 开发服务器任意文件读取漏洞绕过 CVE-2025-30208
+  * Vite 开发服务器通过 Hash 字符绕过任意文件读取漏洞 CVE-2025-32395
   * XStream SSRF 反序列化漏洞 CVE-2020-26258
   * XStream 任意文件删除 反序列化漏洞 CVE-2020-26259
   * XStream 反序列化命令执行漏洞 CVE-2021-21351
@@ -910,8 +930,10 @@ _Disclaimer: The technologies, concepts, and tools provided in this Git reposito
 - 操作系统漏洞
 
   * GNU InetUtils telnetd 参数注入认证绕过漏洞 CVE-2026-24061
+  * Linux Copy Fail 本地提权漏洞 CVE-2026-31431
   * Linux DirtyPipe 权限提升漏洞 CVE-2022-0847
   * Linux eBPF 权限提升漏洞 CVE-2022-23222
+  * Linux kernel xfrm-ESP Dirty Frag 本地提权漏洞 CVE-2026-43284
   * Linux kernel 权限提升漏洞 CVE-2021-3493
   * Linux openvswitch 权限提升漏洞 CVE-2022-2639
   * Linux Polkit 权限提升漏洞 CVE-2021-4034
